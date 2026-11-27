@@ -86,7 +86,7 @@ Powered by Supabase Authentication.
 
 ### Song Details
 
-![PulseMusic Song Details](assets/screenshots/my-playlists.png)
+![PulseMusic My Playlists](assets/screenshots/my-playlists.png)
 
 ### Mobile View
 
@@ -106,6 +106,7 @@ Powered by Supabase Authentication.
 
 ## 📁 Project Structure
 
+```text
 PulseMusic/
 │
 ├── index.html
@@ -121,7 +122,7 @@ PulseMusic/
 ├── assets/
 │   └── screenshots/
 │       ├── home.png
-│       ├── song-details.png
+│       ├── myplaylists.png
 │       └── mobile.png
 │
 ├── images/
@@ -135,6 +136,7 @@ PulseMusic/
     ├── international/
     ├── tamil/
     └── telugu/
+```
 
 ## 🚀 Getting Started
 
